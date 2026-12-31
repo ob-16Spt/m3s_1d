@@ -359,7 +359,7 @@ export default function App() {
                 <div className="plan-heading"><h2>Premium</h2><span>Recommandé</span></div>
                 <p>Plus de puissance pour organiser et retrouver tes idées.</p>
                 <strong className="plan-price">{billingPeriod === 'monthly' ? '4,99 €' : '49,99 €'} <small>/ {billingPeriod === 'monthly' ? 'mois' : 'an'}</small></strong>
-                <button className="btn">Choisir Premium</button>
+                <p className="premium-coming">Fonctionnalités bientôt disponibles pour tous.</p>
               </article>
             </div>
             <div className="pricing-table card">

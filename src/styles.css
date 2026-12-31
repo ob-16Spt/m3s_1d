@@ -144,6 +144,7 @@ h2{font-size:15px;margin:22px 0 10px}
 .plan-price small{font:600 14px Figtree,sans-serif;color:var(--muted);letter-spacing:0}
 .plan-card .btn{width:100%;margin-top:auto}
 .plan-card .btn:disabled{cursor:default;opacity:.65;filter:none;transform:none}
+.premium-coming{margin-top:auto;padding:10px 12px;border-radius:10px;background:var(--soft);color:var(--accent-deep);font-weight:650}
 .pricing-table{padding:4px 14px}
 .pricing-table table{table-layout:fixed}
 .pricing-table th:first-child{width:48%}
